@@ -1,0 +1,35 @@
+Captured: 2026-11-29T23:40:33.5737491+01:00
+Hardware ID filter: PCI\VEN_8086&DEV_15BE
+Enumerator: pnputil /enum-devices /connected /deviceid <hardware ID>
+Details: pnputil /enum-devices /instanceid <instance ID> /properties /drivers
+The output below retains selected fields and omits the full device instance ID.
+
+Matching instance 1
+Device Description:         Intel(R) Ethernet Connection (6) I219-V
+Class Name:                 Net
+Manufacturer Name:          Intel Corporation
+Status:                     Problem
+Problem Code:               10 (0x0A) [CM_PROB_FAILED_START]
+Problem Status:             0xC0000001
+Driver Name:                net1ic64.inf
+    DEVPKEY_Device_HardwareIds [String List]:
+        PCI\VEN_8086&DEV_15BE&SUBSYS_00008086&REV_11
+        PCI\VEN_8086&DEV_15BE&SUBSYS_00008086
+        PCI\VEN_8086&DEV_15BE&CC_020000
+        PCI\VEN_8086&DEV_15BE&CC_0200
+    DEVPKEY_Device_Service [String]:
+        e1i68x64
+    DEVPKEY_Device_IsPresent [Boolean]:
+        TRUE
+    DEVPKEY_Device_HasProblem [Boolean]:
+        TRUE
+    DEVPKEY_Device_DriverDate [FILETIME]:
+        8/3/2015 0:00:00
+    DEVPKEY_Device_DriverVersion [String]:
+        12.19.1.32
+    DEVPKEY_Device_DriverInfPath [String]:
+        net1ic64.inf
+    DEVPKEY_Device_MatchingDeviceId [String]:
+        PCI\VEN_8086&DEV_15BE&SUBSYS_00008086
+    DEVPKEY_Device_DriverProvider [String]:
+        Microsoft

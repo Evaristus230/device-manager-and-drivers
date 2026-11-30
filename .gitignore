@@ -1,0 +1,11 @@
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+
+# transient capture output
+*.tmp
+*.log

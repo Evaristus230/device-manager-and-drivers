@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-11-30T07:17:23.5618477+01:00",
+  "host": {
+    "name": "LAB-PC",
+    "model": "HP EliteBook 830 G6",
+    "os": "Microsoft Windows 11 Pro",
+    "build": "26300",
+    "bios": "R70 Ver. 01.36.00"
+  },
+  "device": {
+    "name": "Intel(R) Ethernet Connection (6) I219-V",
+    "instanceId": "PCI\\VEN_8086&DEV_15BE&SUBSYS_00008086&REV_11\\3&11583659&0&FE",
+    "class": "Net",
+    "service": "e1i68x64",
+    "status": "Error",
+    "problem": 10,
+    "problemDescription": "This device cannot start. (Code 10)."
+  },
+  "driver": {
+    "version": "12.19.1.32",
+    "date": "2015-08-03T01:00:00+01:00",
+    "provider": "Microsoft",
+    "inf": "net1ic64.inf",
+    "binary": "C:\\WINDOWS\\system32\\drivers\\e1i68x64.sys",
+    "fileVersion": "12.19.1.32"
+  },
+  "hardwareIds": [
+    "PCI\\VEN_8086&DEV_15BE&SUBSYS_00008086&REV_11",
+    "PCI\\VEN_8086&DEV_15BE&SUBSYS_00008086",
+    "PCI\\VEN_8086&DEV_15BE&CC_020000",
+    "PCI\\VEN_8086&DEV_15BE&CC_0200"
+  ],
+  "failureHistory": {
+    "count": 44,
+    "first": "2026-10-15T19:59:32.24373+01:00",
+    "last": "2026-11-28T20:03:04.3250625+01:00"
+  },
+  "networkBinding": {
+    "netAdapterPresent": true,
+    "mac": "",
+    "listedInNetsh": false
+  }
+}

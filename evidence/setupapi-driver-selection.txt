@@ -1,0 +1,10 @@
+Source: C:\Windows\INF\setupapi.dev.log
+Selected lines from the matching device installation section.
+SetupAPI timestamps are local (WAT, UTC+01:00 for this endpoint).
+
+>>>  [Device Install (DiShowUpdateDevice) - [DEVICE INSTANCE REDACTED]]
+>>>  Section start 2026/11/29 22:47:34.221
+     dvi:                     Selected Driver:
+     dvi:                          InfFile     - c:\windows\system32\driverstore\filerepository\net1ic64.inf_amd64_93678a2d694d4579\net1ic64.inf
+<<<  Section end 2026/11/29 22:47:43.598
+<<<  [Exit status: SUCCESS]
