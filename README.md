@@ -199,4 +199,4 @@ which also exports them as JSON so the result can be diffed between machines.
 
 ---
 
-*Part of the [Windows 11 IT Support](https://github.com/Evaristus230/windows-11-it-support) lab series.*
+*Author: Okwor Valentine Chinonso — [profile](https://github.com/Evaristus230)*
